@@ -64,7 +64,7 @@ python -m pytest
 
 ## CI
 
-`.github/workflows/ci.yml` runs on Python 3.9, 3.10, 3.11 and 3.12: install, `pytest`, then the CLI itself - a consistent formula, a mismatched one that must be rejected, a conversion, and the whole reference table checked for 17 consistent and 2 rejected.
+`.github/workflows/ci.yml` runs on Python 3.10, 3.11, 3.12 and 3.13: install, `pytest`, then the CLI itself - a consistent formula, a mismatched one that must be rejected, a conversion, and the whole reference table checked for 17 consistent and 2 rejected.
 
 ## Regenerating the demo data
 
