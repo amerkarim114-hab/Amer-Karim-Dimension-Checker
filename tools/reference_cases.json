@@ -1,0 +1,193 @@
+[
+  {
+    "equation": "F = m*a",
+    "symbols": {
+      "F": "N",
+      "m": "kg",
+      "a": "m/s2"
+    },
+    "expect": "ok",
+    "note": "Newton's second law"
+  },
+  {
+    "equation": "E = 1/2*m*v^2",
+    "symbols": {
+      "E": "J",
+      "m": "kg",
+      "v": "m/s"
+    },
+    "expect": "ok",
+    "note": "kinetic energy, with the 1/2"
+  },
+  {
+    "equation": "E = m*v^2",
+    "symbols": {
+      "E": "J",
+      "m": "kg",
+      "v": "m/s"
+    },
+    "expect": "ok",
+    "note": "same dimension without the numeric factor"
+  },
+  {
+    "equation": "E = m*v",
+    "symbols": {
+      "E": "J",
+      "m": "kg",
+      "v": "m/s"
+    },
+    "expect": "fail",
+    "note": "momentum is not energy"
+  },
+  {
+    "equation": "x = v*t + a*t^2/2",
+    "symbols": {
+      "x": "m",
+      "v": "m/s",
+      "a": "m/s2",
+      "t": "s"
+    },
+    "expect": "ok",
+    "note": "uniform acceleration"
+  },
+  {
+    "equation": "v = (2*g*h)^(1/2)",
+    "symbols": {
+      "v": "m/s",
+      "g": "m/s2",
+      "h": "m"
+    },
+    "expect": "ok",
+    "note": "free fall from rest"
+  },
+  {
+    "equation": "W = F*d",
+    "symbols": {
+      "W": "J",
+      "F": "N",
+      "d": "m"
+    },
+    "expect": "ok",
+    "note": "work"
+  },
+  {
+    "equation": "P = W/t",
+    "symbols": {
+      "P": "W",
+      "W": "J",
+      "t": "s"
+    },
+    "expect": "ok",
+    "note": "power"
+  },
+  {
+    "equation": "p = F/A",
+    "symbols": {
+      "p": "Pa",
+      "F": "N",
+      "A": "m^2"
+    },
+    "expect": "ok",
+    "note": "pressure"
+  },
+  {
+    "equation": "V = I*R",
+    "symbols": {
+      "V": "V",
+      "I": "A",
+      "R": "ohm"
+    },
+    "expect": "ok",
+    "note": "Ohm's law"
+  },
+  {
+    "equation": "Q = I*t",
+    "symbols": {
+      "Q": "C",
+      "I": "A",
+      "t": "s"
+    },
+    "expect": "ok",
+    "note": "charge"
+  },
+  {
+    "equation": "C = Q/V",
+    "symbols": {
+      "C": "F",
+      "Q": "C",
+      "V": "V"
+    },
+    "expect": "ok",
+    "note": "capacitance"
+  },
+  {
+    "equation": "T = 2*pi*(L/g)^(1/2)",
+    "symbols": {
+      "T": "s",
+      "L": "m",
+      "g": "m/s2"
+    },
+    "expect": "ok",
+    "note": "pendulum period, using pi as a constant"
+  },
+  {
+    "equation": "F = m*g*h",
+    "symbols": {
+      "F": "N",
+      "m": "kg",
+      "g": "m/s2",
+      "h": "m"
+    },
+    "expect": "fail",
+    "note": "energy on the right, force on the left"
+  },
+  {
+    "equation": "rho = m/V",
+    "symbols": {
+      "rho": "kg/m3",
+      "m": "kg",
+      "V": "m^3"
+    },
+    "expect": "ok",
+    "note": "density"
+  },
+  {
+    "equation": "E = m*c^2",
+    "symbols": {
+      "E": "J",
+      "m": "kg",
+      "c": "m/s"
+    },
+    "expect": "ok",
+    "note": "mass-energy"
+  },
+  {
+    "equation": "f = 1/T",
+    "symbols": {
+      "f": "Hz",
+      "T": "s"
+    },
+    "expect": "ok",
+    "note": "frequency"
+  },
+  {
+    "equation": "F = k*x",
+    "symbols": {
+      "F": "N",
+      "k": "N/m",
+      "x": "m"
+    },
+    "expect": "ok",
+    "note": "Hooke's law"
+  },
+  {
+    "equation": "omega = (k/m)^(1/2)",
+    "symbols": {
+      "omega": "rad/s",
+      "k": "N/m",
+      "m": "kg"
+    },
+    "expect": "ok",
+    "note": "angular frequency: rad/s, and rad is dimensionless in SI"
+  }
+]
