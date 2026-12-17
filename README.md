@@ -1,3 +1,11 @@
+<!-- ak-author -->
+<p align="center">
+  <a href="https://eng-amer-karim.vercel.app"><img src="author.png" width="88" height="88" alt="Eng. Amer Karim"></a><br>
+  <a href="https://eng-amer-karim.vercel.app"><b>Eng. Amer Karim</b> — Senior 2027 · One Day or One Day</a>
+</p>
+
+---
+
 # Amer Karim Dimension Checker
 
 Checking physics and engineering formulas by their SI base dimensions, in Python: give a formula and what each symbol stands for, and the engine says whether the two sides have the same dimension, and what that dimension is.
